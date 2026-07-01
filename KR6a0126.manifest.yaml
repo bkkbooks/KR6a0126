@@ -1,0 +1,5939 @@
+canonical_identifier: bkk:krp/KR6a0126/v1
+canonical_location: https://kanripo.org/bkk/KR6a0126/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 增壹阿含經
+  identifiers:
+    alt_id:
+    - T02n0125
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0125.xml
+    old_id: T02n0125
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 北藏-CB
+  label: 北藏-CB
+  source_xml_id: wit6
+- short: 明異
+  label: 明異
+  source_xml_id: wit8
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit9
+- short: 金藏乙-CB
+  label: 金藏乙-CB
+  source_xml_id: wit10
+- short: 龍-CB
+  label: 龍-CB
+  source_xml_id: wit11
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit7
+- short: 麗
+  label: 麗
+  source_xml_id: wit12
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0126_000.yaml, hash: 'sha256:f89bebeceac374012024368f12be1da4ab3380ae736cfc3f40f17297fd1fabcd'}
+  - {seq: 1, filename: KR6a0126_001.yaml, hash: 'sha256:c1f7eb4c2caedf31870335511e73b60c57c3bcac7c9aa1e1fa5c92835b1980c6'}
+  - {seq: 2, filename: KR6a0126_002.yaml, hash: 'sha256:542ac2c854a7a06635361a00a6d4e0d4365e161440a6ddba5fb7218da1bee605'}
+  - {seq: 3, filename: KR6a0126_003.yaml, hash: 'sha256:d6757a368e9329303dc02563249398ace88e0cbe67b1e2d1cd4c3431ec78cb00'}
+  - {seq: 4, filename: KR6a0126_004.yaml, hash: 'sha256:7a73729ace8fd691acf14fef814cc447c1583bbc822fd94580c7ea6aa9f3ae9a'}
+  - {seq: 5, filename: KR6a0126_005.yaml, hash: 'sha256:64cec81d4d876967020bf6228bc7ff28e8dc166ab28de51796777e2f5989312f'}
+  - {seq: 6, filename: KR6a0126_006.yaml, hash: 'sha256:70c33c48adec8e767e30ad186e191a0ef391d5b43ee796e47651e62a92467bb0'}
+  - {seq: 7, filename: KR6a0126_007.yaml, hash: 'sha256:7f7eb2443126e352047c0c0d4873952b5bc542a25a85f96388e2a0efaafa94be'}
+  - {seq: 8, filename: KR6a0126_008.yaml, hash: 'sha256:2ddab1fc79d93aa68e8132ed1a64211b2cec0756c731562ae16a59f213c1470f'}
+  - {seq: 9, filename: KR6a0126_009.yaml, hash: 'sha256:dbe569c5868b6a99a79ba6d90754fa245f3715afc5f3379c9b983f4b24672487'}
+  - {seq: 10, filename: KR6a0126_010.yaml, hash: 'sha256:e8c9a3b84bb59c8c160eaa8a13867624c8fe76f3fe298fae88d4f8f14d742247'}
+  - {seq: 11, filename: KR6a0126_011.yaml, hash: 'sha256:3eb4483dbc8ecaca2837d37b9e7897097a103f54cc235ec29a92196fe1e2271b'}
+  - {seq: 12, filename: KR6a0126_012.yaml, hash: 'sha256:edfe72644577b7bc63fa1d075a9913a03d44a8a4129649833626317bfa6f550f'}
+  - {seq: 13, filename: KR6a0126_013.yaml, hash: 'sha256:682b1063f71cf1632fc3a2e7cb7c1a9b815d87c22fbcc2481d386f410006654d'}
+  - {seq: 14, filename: KR6a0126_014.yaml, hash: 'sha256:77989f69f9c62d79677fa009d7ed4dd304dcdfc2414bc4ee51f3885578d3b883'}
+  - {seq: 15, filename: KR6a0126_015.yaml, hash: 'sha256:4d3b0a248827a1b3138389f63d747531aa8092f3eebee03e2897356016192933'}
+  - {seq: 16, filename: KR6a0126_016.yaml, hash: 'sha256:6cc0e424c51926fdc36a65fd7283c7b50527cb33bb135a2e3f3a7ed50b59d6cf'}
+  - {seq: 17, filename: KR6a0126_017.yaml, hash: 'sha256:15cba74725c2247058822a736b0771d0f4b1b4b43b9a29a27493014acb41d715'}
+  - {seq: 18, filename: KR6a0126_018.yaml, hash: 'sha256:84fd29a5846e9a836eca77a4e18a8e3efce5a817006f6726ef154bb8b40fa73d'}
+  - {seq: 19, filename: KR6a0126_019.yaml, hash: 'sha256:3f54f0c096d615f58667055e20ed59c7a399575c32bac1e6d77fad455f61080f'}
+  - {seq: 20, filename: KR6a0126_020.yaml, hash: 'sha256:177f8378a99e766f31ad54249efd3d79aee9546d9d9705983c4989b98cad9088'}
+  - {seq: 21, filename: KR6a0126_021.yaml, hash: 'sha256:167cbfb2f4d5a68237f94cb90d9d76fa286d2d20727c83f2e7819bf5ae7fbd92'}
+  - {seq: 22, filename: KR6a0126_022.yaml, hash: 'sha256:fd3f5a7c874c1d6e294aa94b206694e6c8ad7d28728e9190d89e2df788a9ea60'}
+  - {seq: 23, filename: KR6a0126_023.yaml, hash: 'sha256:5844f8a271e3c43233694b913e89b43521eb1589a7d7836881302302a7832c94'}
+  - {seq: 24, filename: KR6a0126_024.yaml, hash: 'sha256:15b32ad64839cedacc81fdc1aa190807828bd6010b4c8d59cc0dd6ed7dc02191'}
+  - {seq: 25, filename: KR6a0126_025.yaml, hash: 'sha256:9787a62f8131a2182f1e571e20b2728aa8c7f6c3cee36376f93721b7b01577dd'}
+  - {seq: 26, filename: KR6a0126_026.yaml, hash: 'sha256:9d8c7ab86deb56e0d7eef371dbfb7764b374c6086583beefdeee04bef062af2b'}
+  - {seq: 27, filename: KR6a0126_027.yaml, hash: 'sha256:d79a1d09cebf7908d3e407c57de453ef17218db5ff814d110c0b1d702c95068e'}
+  - {seq: 28, filename: KR6a0126_028.yaml, hash: 'sha256:2136da484c081cf362908122fe4846b71b84b4702282bf3a8165988cc49e8976'}
+  - {seq: 29, filename: KR6a0126_029.yaml, hash: 'sha256:115015713730d8af5781346962020925f353e510c2d2eceb4739a97099d4be82'}
+  - {seq: 30, filename: KR6a0126_030.yaml, hash: 'sha256:09afb862e7ee50284f822b40ebcb16fc4776300b9a189fe006d8ca325a812bda'}
+  - {seq: 31, filename: KR6a0126_031.yaml, hash: 'sha256:c3c720134629e113da7e31bbb1e51e648e1a4c8005eb0638689aa1631a0a9278'}
+  - {seq: 32, filename: KR6a0126_032.yaml, hash: 'sha256:a1d4f366451a5862379becfe80dfa59e20f38dfd5e84820f158cdb24715ac7b1'}
+  - {seq: 33, filename: KR6a0126_033.yaml, hash: 'sha256:54a0cf6db315448677f1fc0ebeac79825dc253fe32be5bb41dbc0c06eb07f27f'}
+  - {seq: 34, filename: KR6a0126_034.yaml, hash: 'sha256:77dc269e170fd119e262f47021abb081a198bf78d6f55c6bf7e0bc6d70a2606e'}
+  - {seq: 35, filename: KR6a0126_035.yaml, hash: 'sha256:0ece19c1cf567a45cbcd1c4978f2d8fa9efc62fddcef70caa9a5e0baf7fcdc80'}
+  - {seq: 36, filename: KR6a0126_036.yaml, hash: 'sha256:b47309ef695880c7d149abac7afdff9bac4d6d8040c0713c9f14cd0c37beabf9'}
+  - {seq: 37, filename: KR6a0126_037.yaml, hash: 'sha256:1dfe57e56f4317c3e04670643311c40ef776b4f4328b95ebbef66909074a7c86'}
+  - {seq: 38, filename: KR6a0126_038.yaml, hash: 'sha256:899952148f9063830f9b5340a969965f43c06319e38a7ad6198f3c9817ee8a1d'}
+  - {seq: 39, filename: KR6a0126_039.yaml, hash: 'sha256:e6b02576a83c90e9a2cc453e56a8f60ebafd7302accf6d1fd11dfd06b7e28f23'}
+  - {seq: 40, filename: KR6a0126_040.yaml, hash: 'sha256:004f0a9bebf643def4584f883a7d50e57c67505cd1fc49ccd86048ea5834d1fa'}
+  - {seq: 41, filename: KR6a0126_041.yaml, hash: 'sha256:48c185cacdb4bf6c73d215c6ce93fd63e4233c0d5b0b9e20c1a800c5ba6e80f1'}
+  - {seq: 42, filename: KR6a0126_042.yaml, hash: 'sha256:c824498e6ff335ece72a5aa827bb793b6509b8cdedd72ed52447d59392e2a2b5'}
+  - {seq: 43, filename: KR6a0126_043.yaml, hash: 'sha256:d235dba5fd5b86bcc96aaa5f7228d73e33f2070454a16e079bed460c9bdb6a44'}
+  - {seq: 44, filename: KR6a0126_044.yaml, hash: 'sha256:c37d5da14990218dbe4f2cd846399ce30d74805c87cb6b97a91fa2b4229c5199'}
+  - {seq: 45, filename: KR6a0126_045.yaml, hash: 'sha256:a93875eb4b423e24f68374262a172c8efd1967ca0a6764d01a26e1db402ed247'}
+  - {seq: 46, filename: KR6a0126_046.yaml, hash: 'sha256:2feb6bfeb9bee6d0c7fd36a373f7a3ab87034c5936f325deff3fdf289c54d08c'}
+  - {seq: 47, filename: KR6a0126_047.yaml, hash: 'sha256:3860e4a607fe2f782ece044ab2faa77ea3ef0bc6bf297af590659be467731c3d'}
+  - {seq: 48, filename: KR6a0126_048.yaml, hash: 'sha256:2c2083279a91dc9465edcec3a2e482688df3df9511edeed7ada8b77afd5e8d62'}
+  - {seq: 49, filename: KR6a0126_049.yaml, hash: 'sha256:488862d53e6061fe5fa314ff9b44929dcdca64409374b766ff354a7c25b8e5ab'}
+  - {seq: 50, filename: KR6a0126_050.yaml, hash: 'sha256:1fb916ae0fe428ad02756f763ce42dad5ea62f427ae23b178f74dab014e28cc3'}
+  - {seq: 51, filename: KR6a0126_051.yaml, hash: 'sha256:24bf91231c610f09fd61b62a1005837d6888fa0231946ab7a0cb72cc3313fae5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0126_000.markers.yaml, hash: 'sha256:96e278bd47ded36b32e2501183066aafe18c5ad95e147778c9252ca9db2fd530'}
+  - {seq: 1, role: markers, filename: assets/KR6a0126_001.markers.yaml, hash: 'sha256:8405a6fa5a7c1e5dd1b02e08cd72e1078dbc64509c74ed52a11ad7c526f69067'}
+  - {seq: 2, role: markers, filename: assets/KR6a0126_002.markers.yaml, hash: 'sha256:02e9df64334edc911fa8d7bd09455e8c74aae4b813c0052d3418cab359edd437'}
+  - {seq: 3, role: markers, filename: assets/KR6a0126_003.markers.yaml, hash: 'sha256:fffe0ef92c9fea5573d46d2116ff7c9b84ca063d9440fa49e2a634a8d37bd0d6'}
+  - {seq: 4, role: markers, filename: assets/KR6a0126_004.markers.yaml, hash: 'sha256:5546547245ca93b1caf5ecf4531bdea95882deb30bf5209d8ae8cba37c875c28'}
+  - {seq: 5, role: markers, filename: assets/KR6a0126_005.markers.yaml, hash: 'sha256:6aff2d2dc45fb34a9e9b88e8bddc988ba6e1c5faf5efc5bcee74d45739d6ca7c'}
+  - {seq: 6, role: markers, filename: assets/KR6a0126_006.markers.yaml, hash: 'sha256:b4acec1dfaa4aed11f0d1772fcc75df0ec3c58e9dff9d3cab44e1c09a05d446a'}
+  - {seq: 7, role: markers, filename: assets/KR6a0126_007.markers.yaml, hash: 'sha256:a4fd49c96cfd6dd1d62b81f0166ccbfff7b41c39b5807c5732a8a01196a06438'}
+  - {seq: 8, role: markers, filename: assets/KR6a0126_008.markers.yaml, hash: 'sha256:552bef49d952f127d30519b1ebf25d6b0907091ea0beb3667339b99a5b700134'}
+  - {seq: 9, role: markers, filename: assets/KR6a0126_009.markers.yaml, hash: 'sha256:d009d8b69866de1cdcdbad91febf590c77ababfbf751a39faeaa685404c9898e'}
+  - {seq: 10, role: markers, filename: assets/KR6a0126_010.markers.yaml, hash: 'sha256:4052e48f2fdfb7e8c15fa8245a0daea1eba09b9814b9cdad1968771430876596'}
+  - {seq: 11, role: markers, filename: assets/KR6a0126_011.markers.yaml, hash: 'sha256:bc2e6b816de2811726639f0550d32f981ce077cecd4613226f428aacba269b42'}
+  - {seq: 12, role: markers, filename: assets/KR6a0126_012.markers.yaml, hash: 'sha256:90ffd0ff2b0f6c1211a447e119e943626ea3728df8eb6f3c7d4ba07666b4e7b9'}
+  - {seq: 13, role: markers, filename: assets/KR6a0126_013.markers.yaml, hash: 'sha256:612123b256478448c59519b020b1cfb07d06fcc670c731560d32f54f461bedb5'}
+  - {seq: 14, role: markers, filename: assets/KR6a0126_014.markers.yaml, hash: 'sha256:5db9982a4a49f298db3f4e1a8809de4f942b84c05d61871379d7e76a87ab46b7'}
+  - {seq: 15, role: markers, filename: assets/KR6a0126_015.markers.yaml, hash: 'sha256:168279cdc8cf02995b3ed866aaf85f6fefa08f4b0b4119507a4cf2ef1516c0eb'}
+  - {seq: 16, role: markers, filename: assets/KR6a0126_016.markers.yaml, hash: 'sha256:818a90e56017620a039a099234cddc2f61171e79dfd235c1e32f1104f3cf197b'}
+  - {seq: 17, role: markers, filename: assets/KR6a0126_017.markers.yaml, hash: 'sha256:f9ffb9e0f20f13ba070830bc1d855ea1988d9217b4afe32b94fb2dc1765aab30'}
+  - {seq: 18, role: markers, filename: assets/KR6a0126_018.markers.yaml, hash: 'sha256:aaffff3be5c8b60ad464843d227cd0aa306a4cfa5bf78a210a76c2875284a364'}
+  - {seq: 19, role: markers, filename: assets/KR6a0126_019.markers.yaml, hash: 'sha256:f8b1d311dd3ccc4732521a5da1be905f555825f04db9533c2874d13757455976'}
+  - {seq: 20, role: markers, filename: assets/KR6a0126_020.markers.yaml, hash: 'sha256:ef09e0119f37ab0f6ef9fe09cdf3e077c4450f7fd32e04b0fab8c30103002728'}
+  - {seq: 21, role: markers, filename: assets/KR6a0126_021.markers.yaml, hash: 'sha256:62127b271c28a50b41405a7ad6475bba3ab057ad05484be5b9435d465a4650a6'}
+  - {seq: 22, role: markers, filename: assets/KR6a0126_022.markers.yaml, hash: 'sha256:89502e98f353cc1975d015be833c6b53b00e98af8747634d87bb882eb2f32adb'}
+  - {seq: 23, role: markers, filename: assets/KR6a0126_023.markers.yaml, hash: 'sha256:3609c5bc4fb79aa3896c1ebee163e21489bce13dc8a732f368147ff68bfc5c68'}
+  - {seq: 24, role: markers, filename: assets/KR6a0126_024.markers.yaml, hash: 'sha256:9e26329eab39485a46e85f513ac5eea1db821ad7b2b55a1b98ccadb7682a0d66'}
+  - {seq: 25, role: markers, filename: assets/KR6a0126_025.markers.yaml, hash: 'sha256:e1722476b48e81eb93bab2295ff824864e466fc02a9c7480c144ffb4d7fae284'}
+  - {seq: 26, role: markers, filename: assets/KR6a0126_026.markers.yaml, hash: 'sha256:92aaa3d5a09e579c09cc7140236e7f8765fbdfcb9a1e2939660e865c5b717d22'}
+  - {seq: 27, role: markers, filename: assets/KR6a0126_027.markers.yaml, hash: 'sha256:4d27acd828383a51cef0f6c5f1175c23d4c83c292815901ab68450d0f6182bfe'}
+  - {seq: 28, role: markers, filename: assets/KR6a0126_028.markers.yaml, hash: 'sha256:0ee67283874158f9f8a3b2799bead89be6a497fc6474d8aafdc5ed05c10466e1'}
+  - {seq: 29, role: markers, filename: assets/KR6a0126_029.markers.yaml, hash: 'sha256:bcee34029829d84df86b95ad346184bd2dde0be97aa06eddd6335d5fdeb229c2'}
+  - {seq: 30, role: markers, filename: assets/KR6a0126_030.markers.yaml, hash: 'sha256:39f3df415d04d96ccc0a3287c40a0c2743241d0fcadb0823bbd0c603442e05cd'}
+  - {seq: 31, role: markers, filename: assets/KR6a0126_031.markers.yaml, hash: 'sha256:238618e0bb5d61380b1c02a44d55ac024a7170a5ea92f3ab0dae11427ac128df'}
+  - {seq: 32, role: markers, filename: assets/KR6a0126_032.markers.yaml, hash: 'sha256:7e46df3d8a000438d903b2111735767fa8ebecac59039f191010dd4c6956a160'}
+  - {seq: 33, role: markers, filename: assets/KR6a0126_033.markers.yaml, hash: 'sha256:774fd8f6f3a56a188a78617ecf546d6b53f5589af494d4b99226cb37bdb10ef4'}
+  - {seq: 34, role: markers, filename: assets/KR6a0126_034.markers.yaml, hash: 'sha256:f13a0718e141e5b54bbb336b93a5896b31e7846d3bfb7240ca2428b54ca1536e'}
+  - {seq: 35, role: markers, filename: assets/KR6a0126_035.markers.yaml, hash: 'sha256:1b47ad08aee651778cbd043701279cff326118046808a61885741e542612b110'}
+  - {seq: 36, role: markers, filename: assets/KR6a0126_036.markers.yaml, hash: 'sha256:c385cdce8444e51e9de8ed16baab9c6b3315ad85d0086607bc2ea613be7dc553'}
+  - {seq: 37, role: markers, filename: assets/KR6a0126_037.markers.yaml, hash: 'sha256:67df2e17b3b6df39ec34f699c020d2288bc583f3e8ecc8ea173902ea727f5189'}
+  - {seq: 38, role: markers, filename: assets/KR6a0126_038.markers.yaml, hash: 'sha256:26e9b2e77553f66dbbe4cf4dd005f8e79c7a82d5da0ceaf13a60701516a2c765'}
+  - {seq: 39, role: markers, filename: assets/KR6a0126_039.markers.yaml, hash: 'sha256:c5fbb3fb7c08a97bca0d77500c816c4e66c53f48798a4e6673728e16aa34938d'}
+  - {seq: 40, role: markers, filename: assets/KR6a0126_040.markers.yaml, hash: 'sha256:b705d10867890db0c6099332b9e93beece3bb0f5dc4a9ebc1cc334ec44907b58'}
+  - {seq: 41, role: markers, filename: assets/KR6a0126_041.markers.yaml, hash: 'sha256:acba91fb638ecf1aee9093b0100268f8c0266fecb33cbfe0cffd46a919370368'}
+  - {seq: 42, role: markers, filename: assets/KR6a0126_042.markers.yaml, hash: 'sha256:aeca091774b2a9207fb335ed8106749fef44f28912df65c75896a33042bb4576'}
+  - {seq: 43, role: markers, filename: assets/KR6a0126_043.markers.yaml, hash: 'sha256:96039af43014c9fd204ccce0a2d1eb41574f7b5ec56e29bebc0d42666db9a02b'}
+  - {seq: 44, role: markers, filename: assets/KR6a0126_044.markers.yaml, hash: 'sha256:634dbb7def2a7fc56102efb8ddeadea9cb033bdf0738da0b19625471fa7aaa4a'}
+  - {seq: 45, role: markers, filename: assets/KR6a0126_045.markers.yaml, hash: 'sha256:3e3b826e52b80d9af04ebe424fa0f10c177a19395db58fed5e00d30c4aecbfef'}
+  - {seq: 46, role: markers, filename: assets/KR6a0126_046.markers.yaml, hash: 'sha256:abb4c317c6e1a03f84eca5ecec53a93c1d1983fd85ed1b97ff2f3d5a758d265d'}
+  - {seq: 47, role: markers, filename: assets/KR6a0126_047.markers.yaml, hash: 'sha256:4dd778ee8c86f1ce1234ae3aab6e80ada5f6911b0c8b3eb47877d520dc567e07'}
+  - {seq: 48, role: markers, filename: assets/KR6a0126_048.markers.yaml, hash: 'sha256:1120a946d87e57d07ba61207714c3339705a4ef84e9ffa1840cd42d090caa83a'}
+  - {seq: 49, role: markers, filename: assets/KR6a0126_049.markers.yaml, hash: 'sha256:680f93e55030b8f63ac09e536bcb395c739934987fc8047bb06fbbdeb9a5055f'}
+  - {seq: 50, role: markers, filename: assets/KR6a0126_050.markers.yaml, hash: 'sha256:6c04ee7052782219d1b5d0d1ee212625a712dfa40e4786b51206e2f4ba70fda3'}
+  - {seq: 51, role: markers, filename: assets/KR6a0126_051.markers.yaml, hash: 'sha256:cf33edc8187f76fd84293e00f7e120592d13a93e249817e8a9105ec8d50f150c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6a0126_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5687
+  label: 增壹阿含經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-2
+    span:
+    - body
+    - 4143
+    - 4143
+  label: 2 十念品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-3
+    span:
+    - body
+    - 4153
+    - 4153
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-4
+    span:
+    - body
+    - 4274
+    - 4274
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-5
+    span:
+    - body
+    - 4395
+    - 4395
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-6
+    span:
+    - body
+    - 4517
+    - 4517
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-7
+    span:
+    - body
+    - 4638
+    - 4638
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-8
+    span:
+    - body
+    - 4759
+    - 4759
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-9
+    span:
+    - body
+    - 4880
+    - 4880
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-10
+    span:
+    - body
+    - 5002
+    - 5002
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-11
+    span:
+    - body
+    - 5124
+    - 5124
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0126_T_001-mulu-12
+    span:
+    - body
+    - 5247
+    - 5247
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4102
+  label: 增壹阿含經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 3 廣演品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-3
+    span:
+    - body
+    - 527
+    - 527
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-4
+    span:
+    - body
+    - 904
+    - 904
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-5
+    span:
+    - body
+    - 1338
+    - 1338
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-6
+    span:
+    - body
+    - 1706
+    - 1706
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-7
+    span:
+    - body
+    - 2091
+    - 2091
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-8
+    span:
+    - body
+    - 2459
+    - 2459
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-9
+    span:
+    - body
+    - 2834
+    - 2834
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-10
+    span:
+    - body
+    - 3287
+    - 3287
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0126_T_002-mulu-11
+    span:
+    - body
+    - 3712
+    - 3712
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6034
+  label: 增壹阿含經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 4 弟子品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-3
+    span:
+    - body
+    - 250
+    - 250
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-4
+    span:
+    - body
+    - 460
+    - 460
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-5
+    span:
+    - body
+    - 672
+    - 672
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-6
+    span:
+    - body
+    - 860
+    - 860
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-7
+    span:
+    - body
+    - 1073
+    - 1073
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-8
+    span:
+    - body
+    - 1268
+    - 1268
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-9
+    span:
+    - body
+    - 1503
+    - 1503
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-10
+    span:
+    - body
+    - 1725
+    - 1725
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-11
+    span:
+    - body
+    - 1926
+    - 1926
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-12
+    span:
+    - body
+    - 2112
+    - 2112
+  label: 5 比丘尼品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-13
+    span:
+    - body
+    - 2123
+    - 2123
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-14
+    span:
+    - body
+    - 2326
+    - 2326
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-15
+    span:
+    - body
+    - 2523
+    - 2523
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-16
+    span:
+    - body
+    - 2739
+    - 2739
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-17
+    span:
+    - body
+    - 2931
+    - 2931
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-18
+    span:
+    - body
+    - 3156
+    - 3156
+  label: 6 清信士品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-19
+    span:
+    - body
+    - 3167
+    - 3167
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-20
+    span:
+    - body
+    - 3298
+    - 3298
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-21
+    span:
+    - body
+    - 3461
+    - 3461
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-22
+    span:
+    - body
+    - 3616
+    - 3616
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-23
+    span:
+    - body
+    - 3793
+    - 3793
+  label: 7 清信女品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-24
+    span:
+    - body
+    - 3804
+    - 3804
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-25
+    span:
+    - body
+    - 3954
+    - 3954
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-26
+    span:
+    - body
+    - 4095
+    - 4095
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-27
+    span:
+    - body
+    - 4282
+    - 4282
+  label: 8 阿須倫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-28
+    span:
+    - body
+    - 4293
+    - 4293
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-29
+    span:
+    - body
+    - 4730
+    - 4730
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-30
+    span:
+    - body
+    - 4864
+    - 4864
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-31
+    span:
+    - body
+    - 5064
+    - 5064
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-32
+    span:
+    - body
+    - 5179
+    - 5179
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-33
+    span:
+    - body
+    - 5315
+    - 5315
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-34
+    span:
+    - body
+    - 5438
+    - 5438
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-35
+    span:
+    - body
+    - 5583
+    - 5583
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-36
+    span:
+    - body
+    - 5732
+    - 5732
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0126_T_003-mulu-37
+    span:
+    - body
+    - 5855
+    - 5855
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5178
+  label: 增壹阿含經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 9 一子品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-3
+    span:
+    - body
+    - 372
+    - 372
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-4
+    span:
+    - body
+    - 730
+    - 730
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-5
+    span:
+    - body
+    - 852
+    - 852
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-6
+    span:
+    - body
+    - 968
+    - 968
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-7
+    span:
+    - body
+    - 1115
+    - 1115
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-8
+    span:
+    - body
+    - 1260
+    - 1260
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-9
+    span:
+    - body
+    - 1447
+    - 1447
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-10
+    span:
+    - body
+    - 1614
+    - 1614
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-11
+    span:
+    - body
+    - 1801
+    - 1801
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-12
+    span:
+    - body
+    - 2032
+    - 2032
+  label: 10 護心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-13
+    span:
+    - body
+    - 2042
+    - 2042
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-14
+    span:
+    - body
+    - 2367
+    - 2367
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-15
+    span:
+    - body
+    - 2568
+    - 2568
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-16
+    span:
+    - body
+    - 2969
+    - 2969
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-17
+    span:
+    - body
+    - 3756
+    - 3756
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-18
+    span:
+    - body
+    - 4081
+    - 4081
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-19
+    span:
+    - body
+    - 4322
+    - 4322
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-20
+    span:
+    - body
+    - 4616
+    - 4616
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-21
+    span:
+    - body
+    - 4852
+    - 4852
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0126_T_004-mulu-22
+    span:
+    - body
+    - 5018
+    - 5018
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6351
+  label: 增壹阿含經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 11 不逮品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-3
+    span:
+    - body
+    - 121
+    - 121
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-4
+    span:
+    - body
+    - 224
+    - 224
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-5
+    span:
+    - body
+    - 332
+    - 332
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-6
+    span:
+    - body
+    - 439
+    - 439
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-7
+    span:
+    - body
+    - 546
+    - 546
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-8
+    span:
+    - body
+    - 630
+    - 630
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-9
+    span:
+    - body
+    - 791
+    - 791
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-10
+    span:
+    - body
+    - 939
+    - 939
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-11
+    span:
+    - body
+    - 1231
+    - 1231
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-12
+    span:
+    - body
+    - 2038
+    - 2038
+  label: 12 壹入道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-13
+    span:
+    - body
+    - 2050
+    - 2050
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-14
+    span:
+    - body
+    - 4070
+    - 4070
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-15
+    span:
+    - body
+    - 4152
+    - 4152
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-16
+    span:
+    - body
+    - 4307
+    - 4307
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-17
+    span:
+    - body
+    - 4504
+    - 4504
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-18
+    span:
+    - body
+    - 5101
+    - 5101
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-19
+    span:
+    - body
+    - 5509
+    - 5509
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-20
+    span:
+    - body
+    - 5687
+    - 5687
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-21
+    span:
+    - body
+    - 6042
+    - 6042
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0126_T_005-mulu-22
+    span:
+    - body
+    - 6164
+    - 6164
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6213
+  label: 增壹阿含經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 13 利養品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-3
+    span:
+    - body
+    - 304
+    - 304
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-4
+    span:
+    - body
+    - 439
+    - 439
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-5
+    span:
+    - body
+    - 2315
+    - 2315
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-6
+    span:
+    - body
+    - 3226
+    - 3226
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-7
+    span:
+    - body
+    - 5083
+    - 5083
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0126_T_006-mulu-8
+    span:
+    - body
+    - 5342
+    - 5342
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 8788
+  label: 增壹阿含經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 14 五戒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-3
+    span:
+    - body
+    - 148
+    - 148
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-4
+    span:
+    - body
+    - 269
+    - 269
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-5
+    span:
+    - body
+    - 413
+    - 413
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-6
+    span:
+    - body
+    - 538
+    - 538
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-7
+    span:
+    - body
+    - 687
+    - 687
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-8
+    span:
+    - body
+    - 807
+    - 807
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-9
+    span:
+    - body
+    - 935
+    - 935
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-10
+    span:
+    - body
+    - 1047
+    - 1047
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-11
+    span:
+    - body
+    - 1166
+    - 1166
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-12
+    span:
+    - body
+    - 1301
+    - 1301
+  label: 15 有無品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-13
+    span:
+    - body
+    - 1312
+    - 1312
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-14
+    span:
+    - body
+    - 1525
+    - 1525
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-15
+    span:
+    - body
+    - 1738
+    - 1738
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-16
+    span:
+    - body
+    - 1821
+    - 1821
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-17
+    span:
+    - body
+    - 1905
+    - 1905
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-18
+    span:
+    - body
+    - 1988
+    - 1988
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-19
+    span:
+    - body
+    - 2139
+    - 2139
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-20
+    span:
+    - body
+    - 2231
+    - 2231
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-21
+    span:
+    - body
+    - 2334
+    - 2334
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-22
+    span:
+    - body
+    - 2444
+    - 2444
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-23
+    span:
+    - body
+    - 2546
+    - 2546
+  label: 16 火滅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-24
+    span:
+    - body
+    - 2557
+    - 2557
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-25
+    span:
+    - body
+    - 3829
+    - 3829
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-26
+    span:
+    - body
+    - 4009
+    - 4009
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-27
+    span:
+    - body
+    - 4412
+    - 4412
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-28
+    span:
+    - body
+    - 5257
+    - 5257
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-29
+    span:
+    - body
+    - 5492
+    - 5492
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-30
+    span:
+    - body
+    - 5689
+    - 5689
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-31
+    span:
+    - body
+    - 5865
+    - 5865
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-32
+    span:
+    - body
+    - 6053
+    - 6053
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-33
+    span:
+    - body
+    - 6996
+    - 6996
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-34
+    span:
+    - body
+    - 7178
+    - 7178
+  label: 17 安般品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6a0126_T_007-mulu-35
+    span:
+    - body
+    - 7191
+    - 7191
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 5732
+  label: 增壹阿含經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-2
+    span:
+    - body
+    - 94
+    - 94
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-3
+    span:
+    - body
+    - 193
+    - 193
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-4
+    span:
+    - body
+    - 324
+    - 324
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-5
+    span:
+    - body
+    - 527
+    - 527
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-6
+    span:
+    - body
+    - 716
+    - 716
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-7
+    span:
+    - body
+    - 2442
+    - 2442
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-8
+    span:
+    - body
+    - 2967
+    - 2967
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-9
+    span:
+    - body
+    - 3670
+    - 3670
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6a0126_T_008-mulu-10
+    span:
+    - body
+    - 4989
+    - 4989
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 7695
+  label: 增壹阿含經卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 18 慚愧品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-3
+    span:
+    - body
+    - 175
+    - 175
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-4
+    span:
+    - body
+    - 616
+    - 616
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-5
+    span:
+    - body
+    - 2354
+    - 2354
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-6
+    span:
+    - body
+    - 3584
+    - 3584
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-7
+    span:
+    - body
+    - 4942
+    - 4942
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-8
+    span:
+    - body
+    - 5322
+    - 5322
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-9
+    span:
+    - body
+    - 7191
+    - 7191
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-10
+    span:
+    - body
+    - 7445
+    - 7445
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6a0126_T_009-mulu-11
+    span:
+    - body
+    - 7581
+    - 7581
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 4715
+  label: 增壹阿含經卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 19 勸請品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-3
+    span:
+    - body
+    - 451
+    - 451
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-4
+    span:
+    - body
+    - 715
+    - 715
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-5
+    span:
+    - body
+    - 2102
+    - 2102
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-6
+    span:
+    - body
+    - 2213
+    - 2213
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-7
+    span:
+    - body
+    - 2348
+    - 2348
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-8
+    span:
+    - body
+    - 2489
+    - 2489
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-9
+    span:
+    - body
+    - 2623
+    - 2623
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-10
+    span:
+    - body
+    - 3051
+    - 3051
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-11
+    span:
+    - body
+    - 3631
+    - 3631
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6a0126_T_010-mulu-12
+    span:
+    - body
+    - 3747
+    - 3747
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 6639
+  label: 增壹阿含經卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 20 善知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-3
+    span:
+    - body
+    - 151
+    - 151
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-4
+    span:
+    - body
+    - 425
+    - 425
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-5
+    span:
+    - body
+    - 3736
+    - 3736
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-6
+    span:
+    - body
+    - 4182
+    - 4182
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-7
+    span:
+    - body
+    - 4353
+    - 4353
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-8
+    span:
+    - body
+    - 4538
+    - 4538
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-9
+    span:
+    - body
+    - 4805
+    - 4805
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-10
+    span:
+    - body
+    - 5041
+    - 5041
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-11
+    span:
+    - body
+    - 5444
+    - 5444
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-12
+    span:
+    - body
+    - 5590
+    - 5590
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-13
+    span:
+    - body
+    - 5756
+    - 5756
+  label: '12'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6a0126_T_011-mulu-14
+    span:
+    - body
+    - 6363
+    - 6363
+  label: '13'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 9343
+  label: 增壹阿含經卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 21 三寶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-3
+    span:
+    - body
+    - 641
+    - 641
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-4
+    span:
+    - body
+    - 1118
+    - 1118
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-5
+    span:
+    - body
+    - 1555
+    - 1555
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-6
+    span:
+    - body
+    - 1805
+    - 1805
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-7
+    span:
+    - body
+    - 2474
+    - 2474
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-8
+    span:
+    - body
+    - 3077
+    - 3077
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-9
+    span:
+    - body
+    - 3338
+    - 3338
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-10
+    span:
+    - body
+    - 3573
+    - 3573
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-11
+    span:
+    - body
+    - 6227
+    - 6227
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-12
+    span:
+    - body
+    - 6633
+    - 6633
+  label: 22 三供養品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-13
+    span:
+    - body
+    - 6646
+    - 6646
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-14
+    span:
+    - body
+    - 7066
+    - 7066
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-15
+    span:
+    - body
+    - 7205
+    - 7205
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-16
+    span:
+    - body
+    - 7470
+    - 7470
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-17
+    span:
+    - body
+    - 7692
+    - 7692
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-18
+    span:
+    - body
+    - 7867
+    - 7867
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-19
+    span:
+    - body
+    - 8466
+    - 8466
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-20
+    span:
+    - body
+    - 8640
+    - 8640
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-21
+    span:
+    - body
+    - 8885
+    - 8885
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6a0126_T_012-mulu-22
+    span:
+    - body
+    - 9173
+    - 9173
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 7900
+  label: 增壹阿含經卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 23 地主品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-3
+    span:
+    - body
+    - 3561
+    - 3561
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-4
+    span:
+    - body
+    - 4202
+    - 4202
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-5
+    span:
+    - body
+    - 4877
+    - 4877
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-6
+    span:
+    - body
+    - 5922
+    - 5922
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-7
+    span:
+    - body
+    - 6432
+    - 6432
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-8
+    span:
+    - body
+    - 6815
+    - 6815
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-9
+    span:
+    - body
+    - 7131
+    - 7131
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-10
+    span:
+    - body
+    - 7332
+    - 7332
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6a0126_T_013-mulu-11
+    span:
+    - body
+    - 7637
+    - 7637
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 6619
+  label: 增壹阿含經卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 24 高幢品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-3
+    span:
+    - body
+    - 445
+    - 445
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-4
+    span:
+    - body
+    - 2860
+    - 2860
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-5
+    span:
+    - body
+    - 3159
+    - 3159
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-6
+    span:
+    - body
+    - 4405
+    - 4405
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6a0126_T_014-mulu-7
+    span:
+    - body
+    - 4405
+    - 4405
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6a0126_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 5939
+  label: 增壹阿含經卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 8094
+  label: 增壹阿含經卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-mulu-2
+    span:
+    - body
+    - 2363
+    - 2363
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-mulu-3
+    span:
+    - body
+    - 2566
+    - 2566
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-mulu-4
+    span:
+    - body
+    - 7516
+    - 7516
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6a0126_T_016-mulu-5
+    span:
+    - body
+    - 7881
+    - 7881
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 5849
+  label: 增壹阿含經卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 25 四諦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-3
+    span:
+    - body
+    - 498
+    - 498
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-4
+    span:
+    - body
+    - 612
+    - 612
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-5
+    span:
+    - body
+    - 950
+    - 950
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-6
+    span:
+    - body
+    - 1307
+    - 1307
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-7
+    span:
+    - body
+    - 1511
+    - 1511
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-8
+    span:
+    - body
+    - 4237
+    - 4237
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-9
+    span:
+    - body
+    - 4699
+    - 4699
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-10
+    span:
+    - body
+    - 4831
+    - 4831
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6a0126_T_017-mulu-11
+    span:
+    - body
+    - 5382
+    - 5382
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 7681
+  label: 增壹阿含經卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 26 四意斷品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-2
+    span:
+    - body
+    - 23
+    - 23
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-3
+    span:
+    - body
+    - 231
+    - 231
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-4
+    span:
+    - body
+    - 420
+    - 420
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-5
+    span:
+    - body
+    - 600
+    - 600
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-6
+    span:
+    - body
+    - 786
+    - 786
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-7
+    span:
+    - body
+    - 2145
+    - 2145
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-8
+    span:
+    - body
+    - 3135
+    - 3135
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-9
+    span:
+    - body
+    - 4482
+    - 4482
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6a0126_T_018-mulu-10
+    span:
+    - body
+    - 4658
+    - 4658
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 7495
+  label: 增壹阿含經卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-1
+    span:
+    - body
+    - 1722
+    - 1722
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-2
+    span:
+    - body
+    - 2572
+    - 2572
+  label: 27 等趣四諦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-3
+    span:
+    - body
+    - 2586
+    - 2586
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-4
+    span:
+    - body
+    - 3127
+    - 3127
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-5
+    span:
+    - body
+    - 4316
+    - 4316
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-6
+    span:
+    - body
+    - 5179
+    - 5179
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-7
+    span:
+    - body
+    - 5366
+    - 5366
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-8
+    span:
+    - body
+    - 5786
+    - 5786
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-9
+    span:
+    - body
+    - 6124
+    - 6124
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-10
+    span:
+    - body
+    - 6357
+    - 6357
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-11
+    span:
+    - body
+    - 6882
+    - 6882
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6a0126_T_019-mulu-12
+    span:
+    - body
+    - 7123
+    - 7123
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 9654
+  label: 增壹阿含經卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 28 聲聞品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-3
+    span:
+    - body
+    - 4180
+    - 4180
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-4
+    span:
+    - body
+    - 4365
+    - 4365
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-5
+    span:
+    - body
+    - 5111
+    - 5111
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-6
+    span:
+    - body
+    - 7437
+    - 7437
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-7
+    span:
+    - body
+    - 8417
+    - 8417
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6a0126_T_020-mulu-8
+    span:
+    - body
+    - 9220
+    - 9220
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 5339
+  label: 增壹阿含經卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 29 苦樂品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-3
+    span:
+    - body
+    - 1403
+    - 1403
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-4
+    span:
+    - body
+    - 1761
+    - 1761
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-5
+    span:
+    - body
+    - 2359
+    - 2359
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-6
+    span:
+    - body
+    - 2628
+    - 2628
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-7
+    span:
+    - body
+    - 2963
+    - 2963
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-8
+    span:
+    - body
+    - 4089
+    - 4089
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-9
+    span:
+    - body
+    - 4436
+    - 4436
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-10
+    span:
+    - body
+    - 4848
+    - 4848
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6a0126_T_021-mulu-11
+    span:
+    - body
+    - 5184
+    - 5184
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6a0126_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 7882
+  label: 增壹阿含經卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6a0126_T_022-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 30 須陀品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6a0126_T_022-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6a0126_T_022-mulu-3
+    span:
+    - body
+    - 840
+    - 840
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6a0126_T_022-mulu-4
+    span:
+    - body
+    - 1259
+    - 1259
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 11169
+  label: 增壹阿含經卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 31 增上品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-3
+    span:
+    - body
+    - 2117
+    - 2117
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-4
+    span:
+    - body
+    - 3622
+    - 3622
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-5
+    span:
+    - body
+    - 4109
+    - 4109
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-6
+    span:
+    - body
+    - 4509
+    - 4509
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-7
+    span:
+    - body
+    - 5737
+    - 5737
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-8
+    span:
+    - body
+    - 6495
+    - 6495
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-9
+    span:
+    - body
+    - 7083
+    - 7083
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-10
+    span:
+    - body
+    - 9367
+    - 9367
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-11
+    span:
+    - body
+    - 10087
+    - 10087
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6a0126_T_023-mulu-12
+    span:
+    - body
+    - 10587
+    - 10587
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 10254
+  label: 增壹阿含經卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 32 善聚品
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-3
+    span:
+    - body
+    - 331
+    - 331
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-4
+    span:
+    - body
+    - 517
+    - 517
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-5
+    span:
+    - body
+    - 859
+    - 859
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-6
+    span:
+    - body
+    - 3706
+    - 3706
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-7
+    span:
+    - body
+    - 4916
+    - 4916
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-8
+    span:
+    - body
+    - 6786
+    - 6786
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-9
+    span:
+    - body
+    - 8752
+    - 8752
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-10
+    span:
+    - body
+    - 8944
+    - 8944
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-11
+    span:
+    - body
+    - 9178
+    - 9178
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-12
+    span:
+    - body
+    - 9763
+    - 9763
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6a0126_T_024-mulu-13
+    span:
+    - body
+    - 9988
+    - 9988
+  label: '12'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 10496
+  label: 增壹阿含經卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 33 五王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-3
+    span:
+    - body
+    - 1591
+    - 1591
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-4
+    span:
+    - body
+    - 6722
+    - 6722
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-5
+    span:
+    - body
+    - 7713
+    - 7713
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-6
+    span:
+    - body
+    - 8775
+    - 8775
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-7
+    span:
+    - body
+    - 8957
+    - 8957
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-8
+    span:
+    - body
+    - 9134
+    - 9134
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-9
+    span:
+    - body
+    - 9312
+    - 9312
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-10
+    span:
+    - body
+    - 9454
+    - 9454
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6a0126_T_025-mulu-11
+    span:
+    - body
+    - 9565
+    - 9565
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 11815
+  label: 增壹阿含經卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 34 等見品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-3
+    span:
+    - body
+    - 473
+    - 473
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-4
+    span:
+    - body
+    - 5286
+    - 5286
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-5
+    span:
+    - body
+    - 5726
+    - 5726
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-6
+    span:
+    - body
+    - 5882
+    - 5882
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-7
+    span:
+    - body
+    - 9864
+    - 9864
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-8
+    span:
+    - body
+    - 10160
+    - 10160
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-9
+    span:
+    - body
+    - 10353
+    - 10353
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-10
+    span:
+    - body
+    - 10838
+    - 10838
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6a0126_T_026-mulu-11
+    span:
+    - body
+    - 11002
+    - 11002
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 5171
+  label: 增壹阿含經卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 35 邪聚品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-3
+    span:
+    - body
+    - 420
+    - 420
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-4
+    span:
+    - body
+    - 548
+    - 548
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-5
+    span:
+    - body
+    - 776
+    - 776
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-6
+    span:
+    - body
+    - 1108
+    - 1108
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-7
+    span:
+    - body
+    - 1383
+    - 1383
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-8
+    span:
+    - body
+    - 1537
+    - 1537
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-9
+    span:
+    - body
+    - 2448
+    - 2448
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-10
+    span:
+    - body
+    - 3109
+    - 3109
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6a0126_T_027-mulu-11
+    span:
+    - body
+    - 3967
+    - 3967
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-juan-start
+    span:
+    - body
+    - 0
+    - 7885
+  label: 增壹阿含經卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 36 聽法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-3
+    span:
+    - body
+    - 138
+    - 138
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-4
+    span:
+    - body
+    - 262
+    - 262
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-5
+    span:
+    - body
+    - 379
+    - 379
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6a0126_T_028-mulu-6
+    span:
+    - body
+    - 750
+    - 750
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-juan-start
+    span:
+    - body
+    - 0
+    - 5422
+  label: 增壹阿含經卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 37 六重品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-3
+    span:
+    - body
+    - 284
+    - 284
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-4
+    span:
+    - body
+    - 2659
+    - 2659
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-5
+    span:
+    - body
+    - 4364
+    - 4364
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6a0126_T_029-mulu-6
+    span:
+    - body
+    - 4570
+    - 4570
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-juan-start
+    span:
+    - body
+    - 0
+    - 6184
+  label: 增壹阿含經卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-mulu-2
+    span:
+    - body
+    - 1380
+    - 1380
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-mulu-3
+    span:
+    - body
+    - 2202
+    - 2202
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-mulu-4
+    span:
+    - body
+    - 2685
+    - 2685
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6a0126_T_030-mulu-5
+    span:
+    - body
+    - 3338
+    - 3338
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-juan-start
+    span:
+    - body
+    - 0
+    - 7040
+  label: 增壹阿含經卷第三十一
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 38 力品
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-3
+    span:
+    - body
+    - 194
+    - 194
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-4
+    span:
+    - body
+    - 491
+    - 491
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-5
+    span:
+    - body
+    - 844
+    - 844
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-6
+    span:
+    - body
+    - 1835
+    - 1835
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6a0126_T_031-mulu-7
+    span:
+    - body
+    - 2716
+    - 2716
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-juan-start
+    span:
+    - body
+    - 0
+    - 7372
+  label: 增壹阿含經卷第三十二
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-2
+    span:
+    - body
+    - 859
+    - 859
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-3
+    span:
+    - body
+    - 1319
+    - 1319
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-4
+    span:
+    - body
+    - 2111
+    - 2111
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-5
+    span:
+    - body
+    - 3268
+    - 3268
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6a0126_T_032-mulu-6
+    span:
+    - body
+    - 7099
+    - 7099
+  label: '12'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-juan-start
+    span:
+    - body
+    - 0
+    - 9379
+  label: 增壹阿含經卷第三十三
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 39 等法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-3
+    span:
+    - body
+    - 1120
+    - 1120
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-4
+    span:
+    - body
+    - 1781
+    - 1781
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-5
+    span:
+    - body
+    - 2342
+    - 2342
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-6
+    span:
+    - body
+    - 3064
+    - 3064
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-7
+    span:
+    - body
+    - 3297
+    - 3297
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-8
+    span:
+    - body
+    - 3890
+    - 3890
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-9
+    span:
+    - body
+    - 4080
+    - 4080
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-10
+    span:
+    - body
+    - 6633
+    - 6633
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6a0126_T_033-mulu-11
+    span:
+    - body
+    - 7343
+    - 7343
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-juan-start
+    span:
+    - body
+    - 0
+    - 8170
+  label: 增壹阿含經卷第三十四
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 40 七日品
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-3
+    span:
+    - body
+    - 3552
+    - 3552
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-4
+    span:
+    - body
+    - 4559
+    - 4559
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-5
+    span:
+    - body
+    - 5077
+    - 5077
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-6
+    span:
+    - body
+    - 5311
+    - 5311
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6a0126_T_034-mulu-7
+    span:
+    - body
+    - 6465
+    - 6465
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-juan-start
+    span:
+    - body
+    - 0
+    - 7130
+  label: 增壹阿含經卷第三十五
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-2
+    span:
+    - body
+    - 496
+    - 496
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-3
+    span:
+    - body
+    - 1028
+    - 1028
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-4
+    span:
+    - body
+    - 1906
+    - 1906
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-5
+    span:
+    - body
+    - 3232
+    - 3232
+  label: 41 莫畏品
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-6
+    span:
+    - body
+    - 3244
+    - 3244
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-7
+    span:
+    - body
+    - 4169
+    - 4169
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-8
+    span:
+    - body
+    - 5018
+    - 5018
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-9
+    span:
+    - body
+    - 5312
+    - 5312
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6a0126_T_035-mulu-10
+    span:
+    - body
+    - 6158
+    - 6158
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6a0126_T_036-juan-start
+    span:
+    - body
+    - 0
+    - 5968
+  label: 增壹阿含經卷第三十六
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6a0126_T_036-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 42 八難品
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6a0126_T_036-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6a0126_T_036-mulu-3
+    span:
+    - body
+    - 799
+    - 799
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6a0126_T_036-mulu-4
+    span:
+    - body
+    - 2361
+    - 2361
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-juan-start
+    span:
+    - body
+    - 0
+    - 5644
+  label: 增壹阿含經卷第三十七
+  type: juan
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-1
+    span:
+    - body
+    - 1605
+    - 1605
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-2
+    span:
+    - body
+    - 2779
+    - 2779
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-3
+    span:
+    - body
+    - 3246
+    - 3246
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-4
+    span:
+    - body
+    - 4188
+    - 4188
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-5
+    span:
+    - body
+    - 4533
+    - 4533
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-6
+    span:
+    - body
+    - 5112
+    - 5112
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6a0126_T_037-mulu-7
+    span:
+    - body
+    - 5363
+    - 5363
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-juan-start
+    span:
+    - body
+    - 0
+    - 5893
+  label: 增壹阿含經卷第三十八
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 43 馬血天子問八政品
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-2
+    span:
+    - body
+    - 25
+    - 25
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-3
+    span:
+    - body
+    - 987
+    - 987
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-4
+    span:
+    - body
+    - 3673
+    - 3673
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-5
+    span:
+    - body
+    - 4367
+    - 4367
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6a0126_T_038-mulu-6
+    span:
+    - body
+    - 5237
+    - 5237
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-juan-start
+    span:
+    - body
+    - 0
+    - 5533
+  label: 增壹阿含經卷第三十九
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-mulu-1
+    span:
+    - body
+    - 1270
+    - 1270
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-mulu-2
+    span:
+    - body
+    - 2012
+    - 2012
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-mulu-3
+    span:
+    - body
+    - 5118
+    - 5118
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-mulu-4
+    span:
+    - body
+    - 5224
+    - 5224
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6a0126_T_039-mulu-5
+    span:
+    - body
+    - 5385
+    - 5385
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-juan-start
+    span:
+    - body
+    - 0
+    - 6080
+  label: 增壹阿含經卷第四十
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 44 九眾生居品
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-3
+    span:
+    - body
+    - 247
+    - 247
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-4
+    span:
+    - body
+    - 515
+    - 515
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-5
+    span:
+    - body
+    - 952
+    - 952
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-6
+    span:
+    - body
+    - 1431
+    - 1431
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-7
+    span:
+    - body
+    - 1570
+    - 1570
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-8
+    span:
+    - body
+    - 2309
+    - 2309
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-9
+    span:
+    - body
+    - 3735
+    - 3735
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-10
+    span:
+    - body
+    - 3846
+    - 3846
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-11
+    span:
+    - body
+    - 5175
+    - 5175
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6a0126_T_040-mulu-12
+    span:
+    - body
+    - 5592
+    - 5592
+  label: '11'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-juan-start
+    span:
+    - body
+    - 0
+    - 8138
+  label: 增壹阿含經卷第四十一
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 45 馬王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-3
+    span:
+    - body
+    - 1745
+    - 1745
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-4
+    span:
+    - body
+    - 3110
+    - 3110
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-5
+    span:
+    - body
+    - 3628
+    - 3628
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-6
+    span:
+    - body
+    - 4366
+    - 4366
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-7
+    span:
+    - body
+    - 5378
+    - 5378
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6a0126_T_041-mulu-8
+    span:
+    - body
+    - 5816
+    - 5816
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-juan-start
+    span:
+    - body
+    - 0
+    - 6966
+  label: 增壹阿含經卷第四十二
+  type: juan
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 46 結禁品
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-3
+    span:
+    - body
+    - 202
+    - 202
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-4
+    span:
+    - body
+    - 642
+    - 642
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-5
+    span:
+    - body
+    - 1033
+    - 1033
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-6
+    span:
+    - body
+    - 1955
+    - 1955
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-7
+    span:
+    - body
+    - 2553
+    - 2553
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-8
+    span:
+    - body
+    - 3795
+    - 3795
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-9
+    span:
+    - body
+    - 6111
+    - 6111
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-10
+    span:
+    - body
+    - 6297
+    - 6297
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6a0126_T_042-mulu-11
+    span:
+    - body
+    - 6837
+    - 6837
+  label: 5（卷末附文）
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-juan-start
+    span:
+    - body
+    - 0
+    - 6619
+  label: 增壹阿含經卷第四十三
+  type: juan
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 47 善惡品
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-3
+    span:
+    - body
+    - 279
+    - 279
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-4
+    span:
+    - body
+    - 510
+    - 510
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-5
+    span:
+    - body
+    - 1027
+    - 1027
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-6
+    span:
+    - body
+    - 1395
+    - 1395
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-7
+    span:
+    - body
+    - 1891
+    - 1891
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-8
+    span:
+    - body
+    - 2707
+    - 2707
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-9
+    span:
+    - body
+    - 3422
+    - 3422
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-10
+    span:
+    - body
+    - 4270
+    - 4270
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6a0126_T_043-mulu-11
+    span:
+    - body
+    - 5230
+    - 5230
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6a0126_T_044-juan-start
+    span:
+    - body
+    - 0
+    - 5388
+  label: 增壹阿含經卷第四十四
+  type: juan
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6a0126_T_044-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 48 十不善品
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6a0126_T_044-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6a0126_T_044-mulu-3
+    span:
+    - body
+    - 502
+    - 502
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6a0126_T_044-mulu-4
+    span:
+    - body
+    - 2275
+    - 2275
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6a0126_T_045-juan-start
+    span:
+    - body
+    - 0
+    - 4947
+  label: 增壹阿含經卷第四十五
+  type: juan
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6a0126_T_045-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6a0126_T_045-mulu-2
+    span:
+    - body
+    - 1877
+    - 1877
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6a0126_T_045-mulu-3
+    span:
+    - body
+    - 3702
+    - 3702
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-juan-start
+    span:
+    - body
+    - 0
+    - 7832
+  label: 增壹阿含經卷第四十六
+  type: juan
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 49 放牛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-2
+    span:
+    - body
+    - 25
+    - 25
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-3
+    span:
+    - body
+    - 1521
+    - 1521
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-4
+    span:
+    - body
+    - 2015
+    - 2015
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-5
+    span:
+    - body
+    - 2953
+    - 2953
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-6
+    span:
+    - body
+    - 4594
+    - 4594
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6a0126_T_046-mulu-7
+    span:
+    - body
+    - 5683
+    - 5683
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6a0126_T_047-juan-start
+    span:
+    - body
+    - 0
+    - 8584
+  label: 增壹阿含經卷第四十七
+  type: juan
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6a0126_T_047-mulu-1
+    span:
+    - body
+    - 920
+    - 920
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6a0126_T_047-mulu-2
+    span:
+    - body
+    - 2543
+    - 2543
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6a0126_T_047-mulu-3
+    span:
+    - body
+    - 3458
+    - 3458
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6a0126_T_047-mulu-4
+    span:
+    - body
+    - 8377
+    - 8377
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-juan-start
+    span:
+    - body
+    - 0
+    - 10437
+  label: 增壹阿含經卷第四十八
+  type: juan
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 50 禮三寶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-3
+    span:
+    - body
+    - 209
+    - 209
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-4
+    span:
+    - body
+    - 404
+    - 404
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-5
+    span:
+    - body
+    - 608
+    - 608
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-6
+    span:
+    - body
+    - 5456
+    - 5456
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-7
+    span:
+    - body
+    - 6510
+    - 6510
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-8
+    span:
+    - body
+    - 8093
+    - 8093
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-9
+    span:
+    - body
+    - 8318
+    - 8318
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-10
+    span:
+    - body
+    - 9575
+    - 9575
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6a0126_T_048-mulu-11
+    span:
+    - body
+    - 10078
+    - 10078
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-juan-start
+    span:
+    - body
+    - 0
+    - 9829
+  label: 增壹阿含經卷第四十九
+  type: juan
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 51 非常品
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-3
+    span:
+    - body
+    - 226
+    - 226
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-4
+    span:
+    - body
+    - 392
+    - 392
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-5
+    span:
+    - body
+    - 3963
+    - 3963
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-6
+    span:
+    - body
+    - 4910
+    - 4910
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-7
+    span:
+    - body
+    - 5148
+    - 5148
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-8
+    span:
+    - body
+    - 5537
+    - 5537
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-9
+    span:
+    - body
+    - 6983
+    - 6983
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-10
+    span:
+    - body
+    - 8679
+    - 8679
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6a0126_T_049-mulu-11
+    span:
+    - body
+    - 9462
+    - 9462
+  label: '10'
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6a0126_T_050-juan-start
+    span:
+    - body
+    - 0
+    - 5518
+  label: 增壹阿含經卷第五十
+  type: juan
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6a0126_T_050-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 52 大愛道般涅槃品
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6a0126_T_050-mulu-2
+    span:
+    - body
+    - 24
+    - 24
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6a0126_T_050-mulu-3
+    span:
+    - body
+    - 2664
+    - 2664
+  label: '2'
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6a0126_T_050-mulu-4
+    span:
+    - body
+    - 5315
+    - 5315
+  label: '3'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-juan-start
+    span:
+    - body
+    - 0
+    - 6308
+  label: 增壹阿含經卷第五十一
+  type: juan
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: '4'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-2
+    span:
+    - body
+    - 221
+    - 221
+  label: '5'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-3
+    span:
+    - body
+    - 338
+    - 338
+  label: '6'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-4
+    span:
+    - body
+    - 1438
+    - 1438
+  label: '7'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-5
+    span:
+    - body
+    - 2903
+    - 2903
+  label: '8'
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6a0126_T_051-mulu-6
+    span:
+    - body
+    - 4700
+    - 4700
+  label: '9'
+  type: mulu
+  level: 1
+hash: sha256:36c73e427242f247e2a60af2ef6ae639521993711b6c3b9535f4b4d7845d313f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
